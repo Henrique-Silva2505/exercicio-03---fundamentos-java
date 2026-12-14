@@ -14,9 +14,12 @@ public class Main {
         var rectangleBase = scanner.nextDouble();
 
         System.out.println("Digite o valor da altura de um retângulo:");
-        var rectangleHigh = scanner.nextDouble();
+        var rectangleHeight = scanner.nextDouble();
 
-        var area = rectangleBase * rectangleHigh;
+        var area = rectangleBase * rectangleHeight;
+        var perimeter = (rectangleBase + rectangleHeight) * 2;
         System.out.printf("A área de um retângulo é igual a %s\n", area);
+        System.out.printf("O perimetro de um retângulo é igual a %s\n", perimeter);
+        scanner.close();
     }
 }
